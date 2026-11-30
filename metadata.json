@@ -1,0 +1,6 @@
+{
+  "name": "Aperture Venture Studio — AI-Verified Dock-Door Receiving",
+  "description": "Industrial IoT and AI-verified UHF RFID dock-door receiving, ASN reconciliation, sensor fusion, and WMS sandbox dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
